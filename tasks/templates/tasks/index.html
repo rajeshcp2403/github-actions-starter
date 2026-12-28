@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-do list</title>
+  <link rel="stylesheet" href="{% static 'tasks/style.css' %}">
+</head>
+<body>
+  <main>
+    <h1>To-do list</h1>
+    <form id="form">
+      <input id="title" maxlength="200" placeholder="What needs doing?" aria-label="New task" required>
+      <button>Add task</button>
+    </form>
+    <p id="message" role="status"></p>
+    <ul id="list"></ul>
+  </main>
+  <script src="{% static 'tasks/app.js' %}"></script>
+</body>
+</html>
